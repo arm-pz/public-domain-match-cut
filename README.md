@@ -30,7 +30,8 @@ Method adapted from a thread by Simplifying AI ([@simplifyinAI](https://x.com/si
 | `SKILL.md` | The 9-step method |
 | `references/sources.md` | The ten libraries, how to search each, the licence to trust |
 | `references/alignment.md` | Anchor estimation, shot order, pacing |
-| `scripts/build_match_cut.py` | `check` and `render` a manifest into mp4 plus `credits.md` |
+| `scripts/build_match_cut.py` | `check` and `render` a manifest into mp4 plus `<output>.credits.md` |
+| `scripts/preview_anchor.py` | Contact sheet of each shot's anchor circle |
 | `scripts/test_build_match_cut.py` | Self-check: `python3 -I scripts/test_build_match_cut.py` |
 | `evals/` | Prompts and trigger cases |
 
@@ -39,10 +40,10 @@ Method adapted from a thread by Simplifying AI ([@simplifyinAI](https://x.com/si
 - Handles: sourcing public-domain images around one shape and rendering a silent match cut.
 - Does not handle: editing your own footage, storyboarding an existing reel (use `reel-cutaway-storyboard`), AI-generated media, or plain stock-photo hunting.
 
-## Test results (0.1.0)
+## Test results (0.1.1)
 
-- Script: 6 pass, 0 fail (run).
-- Trigger cases: 10 reviewed by hand, 0 executed in a live session.
+- Script tests are in `scripts/test_build_match_cut.py` (licence allow/deny list, coverage warning, end card, preview sheet, credits path).
+- Trigger cases: 10 reviewed by hand in 0.1.0, 0 executed in a live session.
 - Not verified: live queries for Library of Congress, Europeana, Smithsonian, Rijksmuseum, NYPL and National Gallery of Art.
 
 ## Licence
