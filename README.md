@@ -6,6 +6,8 @@ An agent skill that builds a short match-cut video from public-domain and CC0 im
 npx skills add arm-pz/public-domain-match-cut
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/public-domain-match-cut
+
 Or copy this folder into your agent's skills directory (`~/.claude/skills/`, `.agents/skills/`, `.cursor/skills/`). It needs `python3` with Pillow, and `ffmpeg`.
 
 Check it loaded: the skill `public-domain-match-cut` appears in your agent's skill list.
